@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.13.0",
+  "sdk_version": "6.21.0",
   "app_id": "aws-connector",
   "version": "0.1.0",
   "name": "AWS (Amazon Web Services)",
@@ -183,6 +183,7 @@
             "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -245,9 +246,6 @@
             "type": "boolean"
           }
         },
-        "required": [
-          "title"
-        ],
         "title": "DeleteResult",
         "type": "object",
         "x-sdl": "entity"
@@ -366,17 +364,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -442,10 +435,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ProviderConnectionList",
         "type": "object",
         "x-sdl": "entity"
@@ -492,17 +481,12 @@
           "Ec2Instance": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -610,10 +594,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "Ec2Instance",
             "type": "object",
             "x-sdl": "entity"
@@ -621,17 +601,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -697,10 +672,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "Ec2InstanceList",
         "type": "object",
         "x-sdl": "entity"
@@ -747,17 +718,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -883,10 +849,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "Ec2InstanceDetail",
         "type": "object",
         "x-sdl": "entity"
@@ -935,17 +897,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1018,10 +975,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "Ec2ActionResult",
         "type": "object",
         "x-sdl": "entity"
@@ -1070,17 +1023,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1153,10 +1101,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "Ec2ActionResult",
         "type": "object",
         "x-sdl": "entity"
@@ -1191,17 +1135,12 @@
           "S3Bucket": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1274,10 +1213,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "S3Bucket",
             "type": "object",
             "x-sdl": "entity"
@@ -1285,17 +1220,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1361,10 +1291,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "S3BucketList",
         "type": "object",
         "x-sdl": "entity"
@@ -1419,17 +1345,12 @@
           "S3Object": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1507,10 +1428,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "S3Object",
             "type": "object",
             "x-sdl": "entity"
@@ -1518,17 +1435,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1604,10 +1516,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "S3ObjectList",
         "type": "object",
         "x-sdl": "entity"
@@ -1648,17 +1556,12 @@
           "RdsInstance": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1744,10 +1647,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "RdsInstance",
             "type": "object",
             "x-sdl": "entity"
@@ -1755,17 +1654,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1831,10 +1725,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "RdsInstanceList",
         "type": "object",
         "x-sdl": "entity"
@@ -1881,17 +1771,12 @@
           "RdsSnapshot": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1962,10 +1847,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "RdsSnapshot",
             "type": "object",
             "x-sdl": "entity"
@@ -1973,17 +1854,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2049,10 +1925,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "RdsSnapshotList",
         "type": "object",
         "x-sdl": "entity"
@@ -2093,17 +1965,12 @@
           "LambdaFunction": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2191,10 +2058,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "LambdaFunction",
             "type": "object",
             "x-sdl": "entity"
@@ -2202,17 +2065,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2278,10 +2136,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "LambdaFunctionList",
         "type": "object",
         "x-sdl": "entity"
@@ -2336,17 +2190,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2424,10 +2273,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "LambdaInvokeResult",
         "type": "object",
         "x-sdl": "entity"
@@ -2462,17 +2307,12 @@
           "IamUser": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2550,10 +2390,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "IamUser",
             "type": "object",
             "x-sdl": "entity"
@@ -2561,17 +2397,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2637,10 +2468,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IamUserList",
         "type": "object",
         "x-sdl": "entity"
@@ -2675,17 +2502,12 @@
           "IamRole": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2763,10 +2585,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "IamRole",
             "type": "object",
             "x-sdl": "entity"
@@ -2774,17 +2592,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2850,10 +2663,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IamRoleList",
         "type": "object",
         "x-sdl": "entity"
@@ -2900,17 +2709,12 @@
           "CloudWatchAlarm": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2998,10 +2802,6 @@
                 "type": "number"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "CloudWatchAlarm",
             "type": "object",
             "x-sdl": "entity"
@@ -3009,17 +2809,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3085,10 +2880,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "CloudWatchAlarmList",
         "type": "object",
         "x-sdl": "entity"
@@ -3173,17 +2964,12 @@
           "MetricDatapoint": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3256,10 +3042,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "MetricDatapoint",
             "type": "object",
             "x-sdl": "entity"
@@ -3267,17 +3049,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3353,10 +3130,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "MetricStatisticsResult",
         "type": "object",
         "x-sdl": "entity"
@@ -3409,17 +3182,12 @@
           "CostByService": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3487,10 +3255,6 @@
                 "type": "number"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "CostByService",
             "type": "object",
             "x-sdl": "entity"
@@ -3498,17 +3262,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3589,10 +3348,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "CostAndUsageResult",
         "type": "object",
         "x-sdl": "entity"
@@ -3631,17 +3386,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3714,10 +3464,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "CostForecastResult",
         "type": "object",
         "x-sdl": "entity"
@@ -3756,17 +3502,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3859,10 +3600,6 @@
             "type": "number"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "CloudOverview",
         "type": "object",
         "x-sdl": "entity"
@@ -3877,7 +3614,7 @@
   "signals": [],
   "schedules": [],
   "required_scopes": [],
-  "icon_size_bytes": 3178,
+  "icon_size_bytes": 5810,
   "lifecycle": {
     "health_check": {
       "interval_sec": 60
@@ -3896,15 +3633,6 @@
   ],
   "panels": [
     {
-      "panel_id": "secrets",
-      "slot": "right",
-      "title": "Secrets",
-      "tree": {},
-      "icon": "KeyRound",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
       "panel_id": "aws_connect",
       "slot": "left",
       "title": "AWS",
@@ -3912,6 +3640,8 @@
       "icon": "☁️",
       "refresh": "manual",
       "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60,
       "default_width": 320,
       "min_width": 260,
       "max_width": 420
@@ -3923,7 +3653,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "aws_center",
@@ -3932,7 +3664,9 @@
       "tree": {},
       "icon": "☁️",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "aws_settings",
@@ -3941,7 +3675,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     }
   ],
   "pricing": {
